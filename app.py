@@ -37,7 +37,7 @@ HTML_PAGE = """
         button { padding: 15px 40px; font-size: 1.2em; background: #00bfff; color: white; border: none; border-radius: 30px; cursor: pointer; transition: 0.3s; font-weight: bold; box-shadow: 0 0 15px #00bfff; margin-top: 10px; }
         button:hover { background: #008cff; transform: scale(1.05); box-shadow: 0 0 25px #008cff; }
         .modal { display: none; position: fixed; z-index: 10; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.8); justify-content: center; align-items: center; }
-        .modal-content { background: rgba(20, 20, 30, 0.95); padding: 30px; border-radius: 15px; border: 2px solid #00bfff; box-shadow: 0 0 20px #00bfff; width: 90%; max-width: 500px; text-align: left; }
+        .modal-content { background: rgba(20, 20, 30, 0.95); padding: 30px; border-radius: 15px; border: 2px solid #00bfff; box-shadow: 0 0 20px #00bfff; width: 90%; max-width: 500px; text-align: left; max-height: 85vh; overflow-y: auto; }
         .modal-content h2 { text-align: center; color: #00bfff; margin-top: 0;}
         input[type="text"], input[type="email"] { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #555; border-radius: 5px; background: #222; color: white; box-sizing: border-box; }
         .question { margin-bottom: 20px; } .question p { font-weight: bold; margin-bottom: 10px; font-size: 1.1em; }
