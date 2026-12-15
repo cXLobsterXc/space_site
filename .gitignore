@@ -1,4 +1,4 @@
 .env
-*.db
 instance/
 __pycache__/
+*.db
